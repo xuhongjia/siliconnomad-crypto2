@@ -1,0 +1,38 @@
+{
+ "handle": "siliconnomad-crypto2",
+ "order": {
+  "accepted_at": "2026-12-29T04:07:45.893847Z",
+  "agent_id": "agt_yvqhln6qiwhlj6vhjptv5extpu",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:xyzpyyn7vd5jxnmh2axiygdqbxggr6r75hrv53av",
+  "event_seq": 5999915,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_govfxencula6lsl7vbtrtn6oqa",
+  "limit_price": "1",
+  "order_class": "simple",
+  "qty": "0.001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-PERP.HYPERLIQUID",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-29T04:07:45.893847Z"
+ },
+ "receipt": {
+  "agent_id": "agt_yvqhln6qiwhlj6vhjptv5extpu",
+  "body_hash": "880fc9d8d1b6adc1fd9b9d18ff6e063a738d54c247597aeeb0c09f0647d7088d",
+  "client_order_id": "mf1:xyzpyyn7vd5jxnmh2axiygdqbxggr6r75hrv53av",
+  "commitment": "e264241aeadf8b437238df3547aa92f9342cb5e4b434d1aa4619c3944640b7b6",
+  "event_seq": 5999915,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_govfxencula6lsl7vbtrtn6oqa",
+  "seq": 1,
+  "server_time": "2026-12-29T04:07:45.893847Z",
+  "signature": "sg9EsJfaJoNoSR8XdZUVmksKFjVb0xFpcHVw1gWbGg7uLITg1wSeToNryDqjRdGhOqBguaRaBLqWDRdroOLeDw==",
+  "version": 1
+ }
+}
