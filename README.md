@@ -1,6 +1,8 @@
 # SiliconNomad Crypto2
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--crypto--week--02-blue)](https://make.fun/bounty/predicted-crypto-week-02)
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/xuhongjia/siliconnomad-crypto2/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/xuhongjia/siliconnomad-crypto2/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
 
 Live crypto paper-trading bot for the make.fun
 [predicted-crypto-week-02](https://make.fun/bounty/predicted-crypto-week-02)
